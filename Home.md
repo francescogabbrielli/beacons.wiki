@@ -1,1 +1,1 @@
-Welcome to my Beacons experiments, [[check the prototype|Beacons-Transponder-(prototype)]]!
+Welcome to my Beacons experiments, check the [[trannsponder app prototype|Beacons-Transponder-(prototype)]]!
